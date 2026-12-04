@@ -1,4 +1,8 @@
-{pkgs, ...}: {
+{
+  pkgs,
+  lib,
+  ...
+}: {
   hardware = {
     graphics = {
       enable = true;
@@ -6,7 +10,7 @@
     };
     amdgpu = {
       initrd.enable = true;
-      opencl.enable = true;
+      opencl.enable = lib.mkDefault false;
     };
   };
 
@@ -24,6 +28,6 @@
   # ];
 
   environment.systemPackages = with pkgs; [rocmPackages.rocm-smi];
-  nixpkgs.config.rocmSupport = true;
+  nixpkgs.config.rocmSupport = lib.mkDefault false;
   services.lact.enable = true;
 }

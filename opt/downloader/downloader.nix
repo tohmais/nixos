@@ -2,9 +2,9 @@
   hm.home.packages = with pkgs; [
     qbittorrent
     nicotine-plus
-    picard
+    # picard
     ani-cli
-    hydralauncher
+    # hydralauncher
 
     aria2
 

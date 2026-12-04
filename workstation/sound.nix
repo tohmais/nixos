@@ -18,6 +18,8 @@
     };
   };
 
+  services.speechd.enable = false;
+
   hm = {
     services.mpris-proxy.enable = true;
     home.packages = with pkgs; [

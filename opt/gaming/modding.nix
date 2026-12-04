@@ -9,14 +9,14 @@
     home.packages = with pkgs; [
       gale
       limo
-      amethyst-mod-manager-unfree
+      # amethyst-mod-manager-unfree
 
       # TODO: add fluorine when available in nixpkgs
       hedgemodmanager
       lumafly
       doomrunner
       wheelwizard
-      (userPkgs.duck-game-rebuilt)
+      # (userPkgs.duck-game-rebuilt)
       shipwright
       sm64coopdx
       (pkgs.olympus.override {

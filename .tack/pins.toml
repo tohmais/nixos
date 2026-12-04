@@ -1,5 +1,6 @@
 [shorturls]
 gh = "github:{path}"
+noctalia = "gh:noctalia-dev/{path}"
 
 [inputs.nixpkgs]
 url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"

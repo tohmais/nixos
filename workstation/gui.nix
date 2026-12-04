@@ -4,9 +4,9 @@
       mission-center
       bazaar
 
-      bitwarden-desktop
+      # bitwarden-desktop
       libreoffice
-      electron-mail
+      # electron-mail
       optipng # for mpv
     ];
     services.flatpak.packages = [

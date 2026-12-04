@@ -29,8 +29,8 @@
             formatting.command = ["alejandra" "--quiet" "--"];
 
             options = {
-              nixos.expr = "(builtins.getFlake \"/home/${mainUser}/nixos\").nixosConfigurations.${config.networking.hostName}.options";
-              home-manager.expr = "(builtins.getFlake \"/home/${mainUser}/nixos\").homeConfigurations.\"${mainUser}@${config.networking.hostName}\".options";
+              nixos.expr = "(import /home/${mainUser}/nixos/entry.nix).nixosConfigurations.${config.networking.hostName}.options";
+              home-manager.expr = "(import /home/${mainUser}/nixos/entry.nix).nixosConfigurations.${config.networking.hostName}.options.home-manager.users.type.getSubOptions []";
             };
           };
 

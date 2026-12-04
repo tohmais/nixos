@@ -1,9 +1,7 @@
 {pkgs, ...}: {
   hm.home.packages = with pkgs; [
-    gimp3
+    gimp
     obs-studio
-    krita
     kdePackages.kdenlive
-    pinta
   ];
 }

@@ -3,6 +3,7 @@
   config,
   inputs,
   system,
+  userPkgs,
   ...
 }: {
   imports = [
@@ -34,7 +35,6 @@
       platformOptimizations.enable = true;
       extraCompatPackages = with pkgs; [
         proton-ge-bin
-        dwproton-bin
         steamtinkerlaunch
       ];
       extraPackages = with pkgs; [
@@ -68,11 +68,11 @@
       mangohud
       sgdboop
 
-      protonup-rs
       protonplus
 
       winetricks
       # lutris TODO: uncomment when the gtk2 thing is fixed
+      userPkgs.brawlback
 
       heroic
       prismlauncher

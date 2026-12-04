@@ -1,4 +1,13 @@
-{pkgs, ...}: {
+{
+  pkgs,
+  config,
+  ...
+}: let
+  steam-run =
+    if config.programs.steam.enable
+    then config.programs.steam.package.run
+    else pkgs.steam-run;
+in {
   environment.systemPackages = with pkgs; [
     distrobox
 
@@ -20,7 +29,7 @@
     enable = true;
     libraries = with pkgs; [
       icu
-      (pkgs.runCommand "steamrun-lib" {} "mkdir $out; ln -s ${pkgs.steam-run.fhsenv}/usr/lib64 $out/lib")
+      (pkgs.runCommand "steamrun-lib" {} "mkdir $out; ln -s ${steam-run.fhsenv}/usr/lib64 $out/lib")
     ];
   };
 }

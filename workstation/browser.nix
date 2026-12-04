@@ -10,7 +10,7 @@
     imports = [inputs.zen-browser.homeModules.twilight];
 
     programs.zen-browser = {
-      enable = true;
+      enable = false;
       # nativeMessagingHosts = [pkgs.firefoxpwa];
       policies = {
         AutofillAddressEnabled = false;

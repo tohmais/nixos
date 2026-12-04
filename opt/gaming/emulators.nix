@@ -31,12 +31,12 @@
       dolphin-emu
 
       ryubing
-      eden
+      # eden
 
       redumper
 
       gopher64
-      parallel-launcher
+      # parallel-launcher
 
       pcsx2
       ppsspp

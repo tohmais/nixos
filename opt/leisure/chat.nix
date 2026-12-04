@@ -30,6 +30,7 @@
             anonymiseByDefault = true;
           };
           # betterSettings.enable = true;
+          betterYouTubeEmbeds.enable = true;
           clearUrls.enable = true;
           consoleJanitor.enable = true;
           declutter = {
@@ -43,7 +44,6 @@
             removeUnavailableEmojiPicker = true;
           };
           fixDiscordCss.enable = true;
-          fixYoutubeEmbeds.enable = true;
           homeTyping.enable = true;
           noNitroUpsell.enable = true;
           noReplyMention.enable = true;
@@ -59,13 +59,13 @@
             enable = true;
             multiplier = 4.0;
           };
-          youtubeAdblock.enable = true;
         };
       };
     };
 
     home.packages = with pkgs; [
       stoat-desktop
+      signal-desktop
     ];
   };
 }

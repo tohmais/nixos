@@ -19,6 +19,7 @@
 
   # environment.systemPackages = [(pkgs.callPackage userPkgs.sddm-tokyo-night {})];
 
+  /*
   services.greetd = {
     enable = true;
     settings = {
@@ -27,6 +28,18 @@
         user = "greeter";
       };
       vt = 1;
+    };
+  };
+  */
+
+  services.displayManager.noctalia-greeter = {
+    enable = true;
+    settings = {
+      cursor.size = config.hm.stylix.cursor.size;
+    };
+    cursorTheme = {
+      package = config.hm.stylix.cursor.package;
+      name = config.hm.stylix.cursor.name;
     };
   };
 

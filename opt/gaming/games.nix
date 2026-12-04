@@ -16,7 +16,6 @@
       systemdLibs
       libudev0-shim
       (userPkgs.yarc-launcher)
-      yarg
     ];
     sessionVariables = {
       DOTNET_SYSTEM_GLOBALIZATION_INVARIANT = 0;
