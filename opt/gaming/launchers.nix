@@ -73,6 +73,7 @@
       winetricks
       # lutris TODO: uncomment when the gtk2 thing is fixed
       userPkgs.brawlback
+      userPkgs.opengoal-launcher
 
       heroic
       prismlauncher

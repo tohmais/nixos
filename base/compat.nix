@@ -30,6 +30,17 @@ in {
     libraries = with pkgs; [
       icu
       (pkgs.runCommand "steamrun-lib" {} "mkdir $out; ln -s ${steam-run.fhsenv}/usr/lib64 $out/lib")
+      e2fsprogs
+      krb5
+      libGL
+      vulkan-loader
+      libxkbcommon
+      wayland
+      xorg.libX11
+      xorg.libxcb
+      fontconfig
+      freetype
+      dbus
     ];
   };
 }
