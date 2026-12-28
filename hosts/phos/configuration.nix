@@ -29,7 +29,7 @@
 
   time.hardwareClockInLocalTime = true;
   # Set up CachyOS kernel
-  boot.kernelPackages = inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-bore-lto-x86_64-v4;
+  boot.kernelPackages = inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-bore-lto-x86_64-v3;
 
   # Configure keymap in X11
   services.xserver = {
