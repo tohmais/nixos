@@ -40,7 +40,7 @@ url = "gh:NixOS/nixos-hardware/master"
 url = "gh:notashelf/nvf"
 
 [inputs.nixcord]
-url = "gh:FlameFlag/nixcord"
+url = "gh:4evy/nixcord"
 
 [inputs.nixarr]
 url = "gh:rasmus-kirk/nixarr"
@@ -65,12 +65,17 @@ url = "gh:ChrisDKN/Amethyst-Mod-Manager"
 url = "gh:manic-systems/tack"
 exclude_follow = ["nixpkgs"]   # keep its own nixpkgs so cache.manic.systems hits
 
+[inputs.base16]
+url = "gh:SenchoPens/base16.nix"
+patches = [ "https://github.com/SenchoPens/base16.nix/pull/28" ]
+
 [all_follow]
 nixpkgs      = ["nixpkgs-lib"]   
 home-manager = "home-manager"
 flake-parts  = "flake-parts"
 systems      = "systems"
 treefmt-nix  = "treefmt-nix"
+base16 = "base16"
 
 [omit_inputs]
 names = ["flake-compat"]

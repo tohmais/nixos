@@ -36,8 +36,8 @@ in {
       vulkan-loader
       libxkbcommon
       wayland
-      xorg.libX11
-      xorg.libxcb
+      libX11
+      libxcb
       fontconfig
       freetype
       dbus

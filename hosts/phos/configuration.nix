@@ -6,6 +6,7 @@
   config,
   inputs,
   lib,
+  mainUser,
   ...
 }: {
   imports = [
@@ -79,6 +80,15 @@
   hm.home.sessionVariables."TERMINAL" = "ghostty";
 
   programs.kdeconnect.enable = true;
+
+  hardware.openrazer = {
+    enable = true;
+    users = lib.singleton mainUser;
+  };
+
+  environment.systemPackages = [
+    pkgs.polychromatic
+  ];
 
   system.stateVersion = "24.05"; # Did you read the comment?
 }

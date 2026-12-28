@@ -47,7 +47,7 @@ in {
       packages = with pkgs; [
         ripgrep
         fd
-        ranger
+        # ranger - TODO: track merge of https://github.com/NixOS/nixpkgs/pull/608207
         nodejs
         nixfmt
       ];

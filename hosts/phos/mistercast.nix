@@ -5,7 +5,8 @@
 }: {
   networking.firewall.interfaces.enp42s0.allowedUDPPorts = [53 67 32100];
 
-  networking.networkmanager.ensureProfiles.profiles = {
+  /*
+     networking.networkmanager.ensureProfiles.profiles = {
     mister-direct = {
       connection = {
         id = "mister-direct";
@@ -17,6 +18,7 @@
       ipv6.method = "ignore";
     };
   };
+  */
 
   hm = {
     home.packages = [userPkgs.mistercast-linux];

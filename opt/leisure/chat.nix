@@ -16,11 +16,10 @@
       # };
       # equicordPlugins = "${_equicordRepo}/src/equicordplugins";
       enable = true;
-      discord = {
-        equicord.enable = true;
-        vencord.enable = false;
+      discord.electron = {
+        enable = true;
         openASAR.enable = true;
-        # branches = ["canary"];
+        clientMod = "equicord";
       };
 
       config = {
